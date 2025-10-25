@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Career Counselor Chat",
+  "description": "A friendly chatbot designed to provide academic and career advice for a high school student interested in IT but struggling with math. The chatbot remembers the conversation context to offer personalized guidance.",
+  "requestFramePermissions": []
+}
